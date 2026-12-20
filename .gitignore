@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# Environment & secrets — never commit
+.env
+.env.*
+
+# Large, unversioned data artifacts
+data/raw/
+data/processed/
+data/experiments/
+# data/benchmarks/ is intentionally NOT ignored (small, license-checked, committed when allowed)
+
+# Docker local overrides
+docker-compose.override.yml
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Kilo generated state (config under .kilo/ is tracked; this is runtime state)
+.kilo/agent-manager.json
+.kilo/board/BOARD.archive.md
+.kilo/board/metrics.jsonl
